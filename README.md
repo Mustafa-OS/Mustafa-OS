@@ -2,6 +2,8 @@
 
 I'm studying MEng Design Engineering at Imperial College London. I mostly build things with data and AI, and you can try most of the projects below yourself.
 
+6x Hackathon Winner - see my LinkedIn (https://www.linkedin.com/in/mustafaosuleman/)
+
 - Won the **OpenAI × Anima hackathon** (1st of 60 participants, picked from 1,000+ applicants) and the Pocket prize for the best voice-based project
 - First-class in Year 1 and on the Dean's List. I'm also in Imperial's 1st XI
 - Visiting undergraduate at Stanford in summer 2026
