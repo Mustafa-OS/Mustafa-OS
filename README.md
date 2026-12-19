@@ -10,9 +10,9 @@
   <img src="https://img.shields.io/badge/Stanford-visiting_student_2026-8C1515?style=flat-square" alt="Stanford visiting student, 2026">
 </p>
 
-I build products that use AI to do real work: voice agents, iPhone apps, data tools and the odd robot. You can try most of them below.
+I build products that use AI to do real work: voice agents, iPhone apps, data tools and even robots. You can try most of them below.
 
-- MEng Design Engineering at Imperial College London. First-class in Year 1, Dean's List, 1st XI
+- MEng Design Engineering at Imperial College London. First-class and Dean's List in Year 1 (Top 10%) , 1st XI Cricketer
 - Visiting student at Stanford, summer 2026
 - Internships in data science at Turnleaf Analytics and product engineering at Tewke
 
