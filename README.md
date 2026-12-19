@@ -1,93 +1,179 @@
-# Mustafa Suleman
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.svg">
+  <img src="img/banner-light.svg" alt="Mustafa Suleman, product engineer. MEng Design Engineering, Imperial College London." width="100%">
+</picture>
 
-I'm studying MEng Design Engineering at Imperial College London. I mostly build things with data and AI, and you can try most of the projects below yourself.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mustafaosuleman/"><img src="https://img.shields.io/badge/LinkedIn-mustafaosuleman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mustafa.o.suleman@gmail.com"><img src="https://img.shields.io/badge/Email-get_in_touch-ffa31a?style=flat-square&logo=maildotru&logoColor=white&labelColor=1f2328" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Imperial_College_London-MEng_Design_Engineering-003E74?style=flat-square" alt="Imperial College London, MEng Design Engineering">
+  <img src="https://img.shields.io/badge/Stanford-visiting_student_2026-8C1515?style=flat-square" alt="Stanford visiting student, 2026">
+</p>
 
-6x Hackathon Winner - see my LinkedIn (https://www.linkedin.com/in/mustafaosuleman/)
+I build products that use AI to do real work: voice agents, iPhone apps, data tools and the odd robot. You can try most of them below.
 
-- Won the **OpenAI × Anima hackathon** (1st of 60 participants, picked from 1,000+ applicants) and the Pocket prize for the best voice-based project
-- First-class in Year 1 and on the Dean's List. I'm also in Imperial's 1st XI
-- Visiting undergraduate at Stanford in summer 2026
-- Internships in data science at Turnleaf Analytics (machine learning for macro forecasting) and product engineering at Tewke (smart-home hardware)
+- MEng Design Engineering at Imperial College London. First-class in Year 1, Dean's List, 1st XI
+- Visiting student at Stanford, summer 2026
+- Internships in data science at Turnleaf Analytics and product engineering at Tewke
 
-You can reach me on [LinkedIn](https://www.linkedin.com/in/mustafaosuleman/) or at [mustafa.o.suleman@gmail.com](mailto:mustafa.o.suleman@gmail.com).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/wins-dark.svg">
+  <img src="img/wins-light.svg" alt="6x hackathon winner" width="100%">
+</picture>
 
----
+## Featured work
 
-## Projects
+### [Andrew](https://github.com/Mustafa-OS/anima)
 
-### [Andrew](https://github.com/Mustafa-OS/anima) · 1st place, OpenAI × Anima hackathon
+<img src="https://img.shields.io/badge/1st_place-OpenAI_%C3%97_Anima_%C2%B7_%C2%A37%2C500-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: OpenAI × Anima · £7,500"> <img src="https://img.shields.io/badge/Pocket_prize-best_voice_project-ffa31a?style=flat-square&labelColor=1f2328" alt="Pocket prize: best voice project">
 
-Four of us built Andrew in a day. It goes through a GP practice's records, ranks patients by clinical need and puts together a case for a clinician to sign off. Then it phones the patient and books the check-up they're overdue for, working around shift patterns, carers or a language barrier, and passing anything clinical to a GP.
+<a href="https://github.com/Mustafa-OS/anima"><img src="img/projects/andrew.webp" alt="Andrew's outreach queue: patients ranked by clinical need" width="100%"></a>
 
-I built the calling service. The AI can only act through tool calls that the code checks, so it can't book anything until it has confirmed who it's speaking to, and what goes into the patient's record comes from what the code did rather than the model's own summary.
+An AI agent that finds the patients a GP practice has lost touch with, then phones them to book the check-up they're overdue for. Four of us built it in a day, and I built the calling service.
 
-[Live demo](https://mustafa-os.github.io/anima/) · [Code](https://github.com/Mustafa-OS/anima) · TypeScript, React, Twilio, OpenAI
+**[Live demo](https://mustafa-os.github.io/anima/) · [Code](https://github.com/Mustafa-OS/anima)** &nbsp;·&nbsp; <sub>TypeScript · React · Twilio · OpenAI</sub>
 
-<a href="https://github.com/Mustafa-OS/anima"><img src="img/andrew.png" alt="Andrew: outreach queue ranking patients by clinical need" width="800"></a>
+<br>
+
+### [Fit](https://github.com/Mustafa-OS/Fit)
+
+<img src="https://img.shields.io/badge/1st_place-Buildathon_London_by_MongoDB-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: Buildathon London by MongoDB"> <img src="https://img.shields.io/badge/Winner-UCL_Entrepreneurs_Fix_London-ffa31a?style=flat-square&labelColor=1f2328" alt="Winner: UCL Entrepreneurs Fix London">
+
+<a href="https://github.com/Mustafa-OS/Fit"><img src="img/projects/fit.webp" alt="Fit: a flat opened in 3D with each flatmate's things in their room" width="100%"></a>
+
+A shared flat hunt for London flatmates. It checks everyone's stuff against every floor plan on the shortlist, then opens any flat in 3D with each person's things in their own room.
+
+**[Watch the demo](https://youtu.be/B4z7q_My2fI) · [Write-up](https://github.com/Mustafa-OS/Fit)** &nbsp;·&nbsp; <sub>TypeScript · three.js · MongoDB Atlas · Claude API</sub>
+
+<br>
+
+### [Gaffer](https://github.com/Mustafa-OS/Gaffer)
+
+<img src="https://img.shields.io/badge/1st_place-kickoff%28%29_at_Craven_Cottage_%C2%B7_%C2%A3700-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: kickoff() at Craven Cottage · £700">
+
+<a href="https://github.com/Mustafa-OS/Gaffer"><img src="img/projects/gaffer.webp" alt="Gaffer: a live match on a 3D Craven Cottage with Claude rating a substitution" width="100%"></a>
+
+A matchday coach for football fans. It tracks every player's running minute by minute, flags who's tiring or close to an injury, and rates the changes you make. I built it solo on Temporal, so you can kill its servers mid-match and lose nothing.
+
+**[Watch the demo](https://youtu.be/5t3GoHaMreI) · [Write-up](https://github.com/Mustafa-OS/Gaffer)** &nbsp;·&nbsp; <sub>Temporal · Claude · ClickHouse · Next.js</sub>
+
+<br>
+
+### [Dots & Dashes](https://github.com/Mustafa-OS/Gizmo)
+
+<img src="https://img.shields.io/badge/Hardware-Imperial_Physical_Computing-ffa31a?style=flat-square&labelColor=1f2328" alt="Hardware: Imperial Physical Computing">
+
+<a href="https://github.com/Mustafa-OS/Gizmo"><img src="img/projects/dots.webp" alt="Render of Dots & Dashes: the drawing arm above the whiteboard" width="100%"></a>
+
+A robot that plays noughts and crosses with you on a whiteboard. You steer its pen by tilting your head in a sensor headband, and it gets harder every time you win, up to a minimax opponent you can't beat. Built with Musa bin Ali Sajjad.
+
+**[Watch the video](https://www.youtube.com/watch?v=xFsspitdbnM) · [Code](https://github.com/Mustafa-OS/Gizmo)** &nbsp;·&nbsp; <sub>ESP32 · MicroPython · Arduino C++ · Fusion 360</sub>
+
+<br>
+
+### [Stat Hunter](https://github.com/Mustafa-OS/stat-hunter)
+
+<img src="https://img.shields.io/badge/Solo_build-Pre--Christmas_Hack-ffa31a?style=flat-square&labelColor=1f2328" alt="Solo build: Pre-Christmas Hack">
+
+<a href="https://github.com/Mustafa-OS/stat-hunter"><img src="img/projects/stathunter.webp" alt="Stat Hunter: find the stat nobody knows" width="100%"></a>
+
+An AI research desk for sports broadcasters. Over 100 Claude agents, each in its own Modal container, test questions against 25 years of football, cricket and NBA data. Only stats that are real, new and surprising make it onto the on-air graphic.
+
+**[Watch the demo](https://youtu.be/h4Fd26oU8yA) · [Try it](https://mustafa-o-suleman--stat-hunter-web.us-east.modal.run/?demo) · [Code](https://github.com/Mustafa-OS/stat-hunter)** &nbsp;·&nbsp; <sub>Claude · Modal · Python · DuckDB</sub>
+
+<br>
+
+### [BowlIQ](https://github.com/Mustafa-OS/Bowl_IQ)
+
+<img src="https://img.shields.io/badge/iPhone_app-on--device_video_analysis-ffa31a?style=flat-square&labelColor=1f2328" alt="iPhone app: on-device video analysis">
+
+<a href="https://github.com/Mustafa-OS/Bowl_IQ"><img src="img/projects/bowliq.webp" alt="BowlIQ: a delivery posted with its speed and club" width="100%"></a>
+
+Measures how fast you bowl from an ordinary phone video, on the phone, in a few seconds. Every delivery becomes a post with your speed and your action drawn over the release frame.
+
+**[Watch the demo](https://github.com/Mustafa-OS/Bowl_IQ/releases/download/media/BowlIQ-demo.mp4) · [Code](https://github.com/Mustafa-OS/Bowl_IQ)** &nbsp;·&nbsp; <sub>Swift · SwiftUI · Vision</sub>
+
+<br>
+
+### [BatIQ](https://github.com/Mustafa-OS/BatIQ)
+
+<img src="https://img.shields.io/badge/Computer_vision-pose_estimation-ffa31a?style=flat-square&labelColor=1f2328" alt="Computer vision: pose estimation">
+
+<a href="https://github.com/Mustafa-OS/BatIQ"><img src="img/projects/batiq.webp" alt="BatIQ results: the X-factor next to the replay of the shot" width="100%"></a>
+
+Film one cricket shot and BatIQ measures your X-factor: how far your hips have turned ahead of your shoulders at the top of the backlift. Lab studies link it to how fast the bat swings.
+
+**[Watch the demo](https://github.com/Mustafa-OS/BatIQ/releases/download/media/BatIQ-demo.mp4) · [Code](https://github.com/Mustafa-OS/BatIQ)** &nbsp;·&nbsp; <sub>Next.js · FastAPI · MediaPipe</sub>
+
+<br>
+
+### [Sooner](https://github.com/Mustafa-OS/Sooner)
+
+<img src="https://img.shields.io/badge/iPhone_app-works_offline-ffa31a?style=flat-square&labelColor=1f2328" alt="iPhone app: works offline">
+
+<a href="https://github.com/Mustafa-OS/Sooner"><img src="img/projects/sooner.webp" alt="Sooner: NHS waiting times on a map of England and one hospital's queue" width="100%"></a>
+
+Point your phone at an NHS referral letter and Sooner shows where in England you could be treated sooner, with the full shape of each hospital's waiting list rather than one average.
+
+**[Code](https://github.com/Mustafa-OS/Sooner)** &nbsp;·&nbsp; <sub>Swift · SwiftUI · Vision OCR · NHS open data</sub>
+
+<br>
+
+### [BindScope](https://github.com/Mustafa-OS/BindScope)
+
+<img src="https://img.shields.io/badge/AI_for_Science-Imperial_AI_Hackathon-ffa31a?style=flat-square&labelColor=1f2328" alt="AI for Science: Imperial AI Hackathon">
+
+<a href="https://github.com/Mustafa-OS/BindScope"><img src="img/projects/bindscope.webp" alt="Biosensor Studio: reviewing the DNA sequence of a designed binder" width="100%"></a>
+
+Designs the part of a biosensor that grabs the molecule you're testing for, then checks it won't grab look-alikes too. Built with two teammates using Claude, BoltzGen and two small models we fine-tuned.
+
+**[Screen recording](https://github.com/Mustafa-OS/BindScope/releases/download/media/BindScope-demo.mp4) · [Code](https://github.com/Mustafa-OS/BindScope)** &nbsp;·&nbsp; <sub>Python · FastAPI · React · Claude · Boltz-2</sub>
+
+<br>
 
 ### [The T20 Analyst](https://github.com/Mustafa-OS/T20-CricketAnalytics)
 
-Ball-by-ball stats for 13 T20 leagues, about 1.8 million deliveries in total. It started as a PSL dashboard and kept growing. Averages and strike rates ignore context, so I came up with CAIS, a score that weights each ball by the match situation: a six in the last over against a top bowler counts for more than a single in a dead game. The data updates every night, and the pipeline won't publish if its numbers drift from the official records.
+<img src="https://img.shields.io/badge/Live_data-updates_every_night-ffa31a?style=flat-square&labelColor=1f2328" alt="Live data: updates every night">
 
-[Live site](https://mustafa-os.github.io/T20-CricketAnalytics/) · [Code](https://github.com/Mustafa-OS/T20-CricketAnalytics) · Python, pandas, Flask, GitHub Actions
+<a href="https://github.com/Mustafa-OS/T20-CricketAnalytics"><img src="img/projects/t20.webp" alt="The T20 Analyst: CAIS leaderboard with scoring sliders" width="100%"></a>
 
-<a href="https://github.com/Mustafa-OS/T20-CricketAnalytics"><img src="img/t20-analyst.png" alt="The T20 Analyst: CAIS leaderboard with tunable scoring controls" width="800"></a>
+Ball-by-ball stats for 13 T20 competitions and 1.8 million balls. Players are ranked by CAIS, a score I designed that weighs each ball by how much it mattered to the match.
 
-### [Bitcoin options platform](https://github.com/Mustafa-OS/BTC-Trading-Project)
+**[Live site](https://mustafa-os.github.io/T20-CricketAnalytics/) · [Code](https://github.com/Mustafa-OS/T20-CricketAnalytics)** &nbsp;·&nbsp; <sub>Python · pandas · Flask · GitHub Actions</sub>
 
-I built this to learn how options market makers manage risk. It connects to Deribit, fits a volatility smile (SVI) to live Bitcoin option prices, and shows the portfolio's Greeks and how they'd change if Bitcoin moved 10% either way. A bot delta-hedges on its own, tightening its trigger when gamma is high, and a backtester lets you try hedging rules on historical prices.
+<br>
 
-[Browser demo](https://mustafa-os.github.io/BTC-Trading-Project/) · [Code](https://github.com/Mustafa-OS/BTC-Trading-Project) · Python, NumPy, SciPy, WebSockets
-
-<a href="https://github.com/Mustafa-OS/BTC-Trading-Project"><img src="img/svi-vol-surface.png" alt="Automated delta hedger with live activity log" width="800"></a>
-
-### [Agora](https://github.com/Mustafa-OS/agora-mvp)
-
-A team venture project from Stanford's ENGR145 course in technology entrepreneurship. Fans can bet on athletes but they can't invest in them, so Agora lets them buy shares in an athlete's brand. I'm a co-founder and led the algorithm design, which meant building the valuation engine that prices each athlete from their stats, age and fitness. All the trading is simulated.
-
-[Live demo](https://mustafa-os.github.io/agora-mvp/) · [Code](https://github.com/Mustafa-OS/agora-mvp) · JavaScript, Python
-
-<a href="https://github.com/Mustafa-OS/agora-mvp"><img src="img/agora.png" alt="Agora: athlete page with fair-value history and trade panel" width="800"></a>
-
-### [Golazo](https://github.com/Mustafa-OS/golazo-wc26)
-
-A prediction game I made so Imperial students could play along with the 2026 World Cup. You pick More or Less on player stat lines like shots, saves and goals, and compete on a leaderboard with the rest of Imperial. Riskier picks score more. The server fetches the football data on a schedule and caches it, so 1,000 players cost the same in API calls as 10. Nobody bets money; it's for bragging rights.
-
-[Play it](https://golazo-wc.web.app) · [Code](https://github.com/Mustafa-OS/golazo-wc26) · React, Firebase, Cloud Functions
-
-<a href="https://github.com/Mustafa-OS/golazo-wc26"><img src="img/golazo.png" alt="Golazo: call More or Less on World Cup player stats" width="800"></a>
-
-## Other projects
+## More projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**NBA Player Valuation**](https://github.com/Mustafa-OS/nba-player-valuation) | Rates every NBA player on production, age and fitness, with every assumption as a slider. The pricing model behind Agora. | Python, Streamlit |
-| [**ClearVote**](https://github.com/Mustafa-OS/ClearVote) · [demo](https://mustafa-os.github.io/ClearVote/) | Compare UK election candidates on their promises alone, with names and parties hidden until you reveal them. Built at the Claude AI hackathon. | React, TypeScript |
-| [**MAG-7 ETF Arbitrage**](https://github.com/Mustafa-OS/MAG-7-ETF-Arbitrage-Strategy) | Backtest of a strategy that trades an ETF against the stocks inside it. Rebuilt from scratch after Goldman Sachs' quant strategies programme. | Python, pandas |
-| [**Heart Disease Prediction**](https://github.com/Mustafa-OS/heart-disease-prediction) | Predicts heart disease from routine clinical tests with 85% test accuracy, and shows which tests matter most. Year 1 coursework. | Python, scikit-learn |
+| [**Agora**](https://github.com/Mustafa-OS/agora-mvp) · [demo](https://mustafa-os.github.io/agora-mvp/) | Stanford venture project: a market where fans trade shares in athletes. I built the pricing engine. | JavaScript, Python |
+| [**Golazo**](https://github.com/Mustafa-OS/golazo-wc26) · [play](https://golazo-wc.web.app) | A World Cup 2026 prediction game for Imperial students. | React, Firebase |
+| [**Bitcoin options platform**](https://github.com/Mustafa-OS/BTC-Trading-Project) · [demo](https://mustafa-os.github.io/BTC-Trading-Project/) | Fits a volatility smile to live Deribit prices and delta-hedges on its own. | Python, SciPy |
+| [**NBA Player Valuation**](https://github.com/Mustafa-OS/nba-player-valuation) | Rates every NBA player on production, age and fitness. | Python, Streamlit |
+| [**ClearVote**](https://github.com/Mustafa-OS/ClearVote) · [demo](https://mustafa-os.github.io/ClearVote/) | Compare UK election candidates on their pledges alone. | React, TypeScript |
+| [**MAG-7 ETF Arbitrage**](https://github.com/Mustafa-OS/MAG-7-ETF-Arbitrage-Strategy) | Backtest of trading an ETF against the stocks inside it. | Python, pandas |
+| [**Heart Disease Prediction**](https://github.com/Mustafa-OS/heart-disease-prediction) | Predicts heart disease from routine tests, 85% test accuracy. | Python, scikit-learn |
+| **MEGABITE** | Gesture-controlled cooking assistant, an Imperial group project. | MediaPipe, ESP32, React |
+| **Handheld games console** | Raspberry Pi Pico console, from breadboard to 3D-printed case. | MicroPython, Fusion 360 |
 
-## Hardware
+## Toolbox
 
-### MEGABITE
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,swift,fastapi,flask,tailwind,threejs,mongodb,firebase,pytorch,sklearn,docker,vercel,arduino,raspberrypi,matlab&perline=10&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,swift,fastapi,flask,tailwind,threejs,mongodb,firebase,pytorch,sklearn,docker,vercel,arduino,raspberrypi,matlab&perline=10&theme=light" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Swift, FastAPI, Flask, Tailwind, three.js, MongoDB, Firebase, PyTorch, scikit-learn, Docker, Vercel, Arduino, Raspberry Pi, MATLAB">
+</picture>
 
-A hands-free cooking assistant you control with hand gestures, built as an Imperial group project for Human Centred Design. MediaPipe tracks your hands, an ESP32 runs the hardware, there's a React app to control it, and the casing was designed in Fusion 360.
+Plus Claude and OpenAI APIs, tool-calling agents, Temporal, Modal, Twilio, MediaPipe and Fusion 360.
 
-<img src="img/megabite.png" alt="MEGABITE: exploded render of the gesture-controlled cooking assistant" width="800">
+## Activity
 
-### Handheld games console
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mustafa-OS/Mustafa-OS/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Mustafa-OS/Mustafa-OS/output/snake-light.svg" alt="My contribution graph being eaten by a snake" width="100%">
+</picture>
 
-Built from scratch around a Raspberry Pi Pico. It went from a breadboard prototype to a Fusion 360 enclosure, then to a soldered, 3D-printed console that runs MicroPython games.
-
-<p>
-  <img src="img/console-breadboard.png" alt="Breadboard prototype" height="220">
-  <img src="img/console-cad.png" alt="Fusion 360 enclosure design" height="220">
-  <img src="img/console-finished.png" alt="Finished 3D-printed console running Tetris" height="220">
-</p>
-
-## Tools I use
-
-**Languages:** Python · TypeScript / JavaScript · MATLAB · MicroPython<br>
-**Data & ML:** pandas · NumPy · SciPy · scikit-learn · PyTorch<br>
-**Web & apps:** React · Vite · Flask · Streamlit · Firebase · Node<br>
-**AI & voice:** OpenAI APIs · Twilio · tool-calling agents<br>
-**Hardware:** ESP32 · Raspberry Pi Pico · Fusion 360 · soldering & 3D printing
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/footer-dark.svg">
+  <img src="img/footer-light.svg" alt="" width="100%" aria-hidden="true">
+</picture>
