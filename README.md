@@ -166,13 +166,6 @@ Ball-by-ball stats for 13 T20 competitions and 1.8 million balls. Players are ra
 
 Plus Claude and OpenAI APIs, tool-calling agents, Temporal, Modal, Twilio, MediaPipe and Fusion 360.
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mustafa-OS/Mustafa-OS/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Mustafa-OS/Mustafa-OS/output/snake-light.svg" alt="My contribution graph being eaten by a snake" width="100%">
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/footer-dark.svg">
   <img src="img/footer-light.svg" alt="" width="100%" aria-hidden="true">
