@@ -55,7 +55,7 @@ A shared flat hunt for London flatmates. It checks everyone's stuff against ever
 
 A matchday coach for football fans. It tracks every player's running minute by minute, flags who's tiring or close to an injury, and rates the changes you make. I built it solo on Temporal, so you can kill its servers mid-match and lose nothing.
 
-**[Watch the demo](https://youtu.be/5t3GoHaMreI) · [Write-up](https://github.com/Mustafa-OS/Gaffer)** &nbsp;·&nbsp; <sub>Temporal · Claude · ClickHouse · Next.js</sub>
+**[Watch the demo](https://youtu.be/j3mUFvCir-o) · [Write-up](https://github.com/Mustafa-OS/Gaffer)** &nbsp;·&nbsp; <sub>Temporal · Claude · ClickHouse · Next.js</sub>
 
 <br>
 
