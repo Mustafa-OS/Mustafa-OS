@@ -47,18 +47,6 @@ A shared flat hunt for London flatmates. It checks everyone's stuff against ever
 
 <br>
 
-### [Gaffer](https://github.com/Mustafa-OS/Gaffer)
-
-<img src="https://img.shields.io/badge/1st_place-kickoff%28%29_at_Craven_Cottage_%C2%B7_%C2%A3700-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: kickoff() at Craven Cottage · £700">
-
-<a href="https://github.com/Mustafa-OS/Gaffer"><img src="img/projects/gaffer.webp" alt="Gaffer: a live match on a 3D Craven Cottage with Claude rating a substitution" width="100%"></a>
-
-A matchday coach for football fans. It tracks every player's running minute by minute, flags who's tiring or close to an injury, and rates the changes you make. I built it solo on Temporal, so you can kill its servers mid-match and lose nothing.
-
-**[Watch the demo](https://youtu.be/j3mUFvCir-o) · [Write-up](https://github.com/Mustafa-OS/Gaffer)** &nbsp;·&nbsp; <sub>Temporal · Claude · ClickHouse · Next.js</sub>
-
-<br>
-
 ### [Stat Hunter](https://github.com/Mustafa-OS/stat-hunter)
 
 <img src="https://img.shields.io/badge/1st_place-Modal_track_%C2%B7_UK_AI_Agents_Lab_Hack-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: Modal track · UK AI Agents Lab Hack"> <img src="https://img.shields.io/badge/Solo_build-1f2328?style=flat-square" alt="Solo build">
@@ -80,6 +68,42 @@ An AI research desk for sports broadcasters. Over 100 Claude agents, each in its
 A robot that plays noughts and crosses with you on a whiteboard. You steer its pen by tilting your head in a sensor headband, and it gets harder every time you win, up to a minimax opponent you can't beat. Built with Musa bin Ali Sajjad.
 
 **[Watch the video](https://www.youtube.com/watch?v=xFsspitdbnM) · [Code](https://github.com/Mustafa-OS/Gizmo)** &nbsp;·&nbsp; <sub>ESP32 · MicroPython · Arduino C++ · Fusion 360</sub>
+
+<br>
+
+### MEGABITE
+
+<img src="https://img.shields.io/badge/Group_project-Imperial_Human--Centred_Design-ffa31a?style=flat-square&labelColor=1f2328" alt="Group project: Imperial Human-Centred Design">
+
+<img src="img/projects/megabite.webp" alt="MEGABITE: render of the orange chef-hat cooking robot" width="100%">
+
+A screen-free cooking assistant for students who have never cooked. It reads each recipe step aloud and you control it with seven hand gestures, so you never touch a greasy phone. A camera on a two-axis swivel follows your face around the kitchen. We designed it with students in co-design sessions, and I built the recipe-picker app that launches it.
+
+<sub>MediaPipe · Python · Arduino · React</sub>
+
+<br>
+
+### [Gaffer](https://github.com/Mustafa-OS/Gaffer)
+
+<img src="https://img.shields.io/badge/1st_place-kickoff%28%29_at_Craven_Cottage_%C2%B7_%C2%A3700-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: kickoff() at Craven Cottage · £700">
+
+<a href="https://github.com/Mustafa-OS/Gaffer"><img src="img/projects/gaffer.webp" alt="Gaffer: a live match on a 3D Craven Cottage with Claude rating a substitution" width="100%"></a>
+
+A matchday coach for football fans. It tracks every player's running minute by minute, flags who's tiring or close to an injury, and rates the changes you make. I built it solo on Temporal, so you can kill its servers mid-match and lose nothing.
+
+**[Watch the demo](https://youtu.be/j3mUFvCir-o) · [Write-up](https://github.com/Mustafa-OS/Gaffer)** &nbsp;·&nbsp; <sub>Temporal · Claude · ClickHouse · Next.js</sub>
+
+<br>
+
+### [Claret Follow-up Desk](https://github.com/Mustafa-OS/claret-follow-up-desk)
+
+<img src="https://img.shields.io/badge/3rd_place-Algosoup_FDE_Hackathon-ffa31a?style=flat-square&labelColor=1f2328" alt="3rd place: Algosoup FDE Hackathon"> <img src="https://img.shields.io/badge/Team_build-1f2328?style=flat-square" alt="Team build">
+
+<a href="https://claret-follow-up-desk.vercel.app"><img src="img/projects/claret.webp" alt="Follow-up Desk landing page: Claret's bankers lose half a day a week chasing email" width="100%"></a>
+
+An agent that tells venture-debt bankers at Claret Capital who to chase today. It reads the outreach mailbox and the CRM, works out where every conversation stands, quotes the line of the email that proves it, and drafts a follow-up for the banker to approve. On Claret's own labelled threads it scored 100%, against 47.5% for the usual last-sender rule.
+
+**[Try it](https://claret-follow-up-desk.vercel.app) · [Code](https://github.com/Mustafa-OS/claret-follow-up-desk)** &nbsp;·&nbsp; <sub>Claude · Next.js · TypeScript · transformers.js</sub>
 
 <br>
 
@@ -154,7 +178,6 @@ Ball-by-ball stats for 13 T20 competitions and 1.8 million balls. Players are ra
 | [**ClearVote**](https://github.com/Mustafa-OS/ClearVote) · [demo](https://mustafa-os.github.io/ClearVote/) | Compare UK election candidates on their pledges alone. | React, TypeScript |
 | [**MAG-7 ETF Arbitrage**](https://github.com/Mustafa-OS/MAG-7-ETF-Arbitrage-Strategy) | Backtest of trading an ETF against the stocks inside it. | Python, pandas |
 | [**Heart Disease Prediction**](https://github.com/Mustafa-OS/heart-disease-prediction) | Predicts heart disease from routine tests, 85% test accuracy. | Python, scikit-learn |
-| **MEGABITE** | Gesture-controlled cooking assistant, an Imperial group project. | MediaPipe, ESP32, React |
 | **Handheld games console** | Raspberry Pi Pico console, from breadboard to 3D-printed case. | MicroPython, Fusion 360 |
 
 ## Toolbox
