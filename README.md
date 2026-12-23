@@ -18,7 +18,7 @@ I build products that use AI to do real work: voice agents, iPhone apps, data to
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/wins-dark.svg">
-  <img src="img/wins-light.svg" alt="6x hackathon winner" width="100%">
+  <img src="img/wins-light.svg" alt="7x hackathon winner" width="100%">
 </picture>
 
 ## Featured work
@@ -59,6 +59,18 @@ A matchday coach for football fans. It tracks every player's running minute by m
 
 <br>
 
+### [Stat Hunter](https://github.com/Mustafa-OS/stat-hunter)
+
+<img src="https://img.shields.io/badge/1st_place-Modal_track_%C2%B7_UK_AI_Agents_Lab_Hack-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: Modal track · UK AI Agents Lab Hack"> <img src="https://img.shields.io/badge/Solo_build-1f2328?style=flat-square" alt="Solo build">
+
+<a href="https://github.com/Mustafa-OS/stat-hunter"><img src="img/projects/stathunter.webp" alt="Stat Hunter: find the stat nobody knows" width="100%"></a>
+
+An AI research desk for sports broadcasters. Over 100 Claude agents, each in its own Modal container, test questions against 25 years of football, cricket and NBA data. Only stats that are real, new and surprising make it onto the on-air graphic.
+
+**[Watch the demo](https://youtu.be/h4Fd26oU8yA) · [Try it](https://mustafa-o-suleman--stat-hunter-web.us-east.modal.run/?demo) · [Code](https://github.com/Mustafa-OS/stat-hunter)** &nbsp;·&nbsp; <sub>Claude · Modal · Python · DuckDB</sub>
+
+<br>
+
 ### [Dots & Dashes](https://github.com/Mustafa-OS/Gizmo)
 
 <img src="https://img.shields.io/badge/Hardware-Imperial_Physical_Computing-ffa31a?style=flat-square&labelColor=1f2328" alt="Hardware: Imperial Physical Computing">
@@ -68,18 +80,6 @@ A matchday coach for football fans. It tracks every player's running minute by m
 A robot that plays noughts and crosses with you on a whiteboard. You steer its pen by tilting your head in a sensor headband, and it gets harder every time you win, up to a minimax opponent you can't beat. Built with Musa bin Ali Sajjad.
 
 **[Watch the video](https://www.youtube.com/watch?v=xFsspitdbnM) · [Code](https://github.com/Mustafa-OS/Gizmo)** &nbsp;·&nbsp; <sub>ESP32 · MicroPython · Arduino C++ · Fusion 360</sub>
-
-<br>
-
-### [Stat Hunter](https://github.com/Mustafa-OS/stat-hunter)
-
-<img src="https://img.shields.io/badge/Solo_build-Pre--Christmas_Hack-ffa31a?style=flat-square&labelColor=1f2328" alt="Solo build: Pre-Christmas Hack">
-
-<a href="https://github.com/Mustafa-OS/stat-hunter"><img src="img/projects/stathunter.webp" alt="Stat Hunter: find the stat nobody knows" width="100%"></a>
-
-An AI research desk for sports broadcasters. Over 100 Claude agents, each in its own Modal container, test questions against 25 years of football, cricket and NBA data. Only stats that are real, new and surprising make it onto the on-air graphic.
-
-**[Watch the demo](https://youtu.be/h4Fd26oU8yA) · [Try it](https://mustafa-o-suleman--stat-hunter-web.us-east.modal.run/?demo) · [Code](https://github.com/Mustafa-OS/stat-hunter)** &nbsp;·&nbsp; <sub>Claude · Modal · Python · DuckDB</sub>
 
 <br>
 

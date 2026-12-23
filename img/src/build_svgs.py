@@ -22,7 +22,7 @@ MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monosp
 
 PHRASES = [
     "I build AI products that do real work.",
-    "6x hackathon winner.",
+    "7x hackathon winner.",
     "Voice agents, iPhone apps, robots and data tools.",
     "MEng Design Engineering at Imperial College London.",
 ]
@@ -133,6 +133,7 @@ WINS = [
     ("1st", "Buildathon London", "by MongoDB"),
     ("1st", "Fix London", "UCL Entrepreneurs"),
     ("1st", "kickoff()", "Craven Cottage · £700"),
+    ("1st", "UK AI Agents Lab", "Modal track"),
     ("3rd", "Algosoup", "FDE Hackathon"),
     ("Top 5", "Tangem", "Build Night"),
 ]
@@ -140,19 +141,19 @@ WINS = [
 
 def wins(th):
     c = THEMES[th]
-    W, H, gap, top = 1200, 176, 14, 44
+    W, H, gap, top, pad = 1200, 176, 10, 44, 16
     tw = (W - gap * (len(WINS) - 1)) / len(WINS)
     tiles = []
     for i, (place, event, sub) in enumerate(WINS):
         x = i * (tw + gap)
         tiles.append(f'''<g class="tile" style="animation-delay:{0.08 * i:.2f}s">
   <rect x="{x + 0.5:.1f}" y="{top + 0.5}" width="{tw - 1:.1f}" height="{H - top - 1}" rx="14" fill="{c["tile"]}" stroke="{c["line"]}"/>
-  <rect class="bar" x="{x + 20:.1f}" y="{top}" width="{tw - 40:.1f}" height="2" rx="1" fill="{c["accent"]}" style="animation-delay:{0.5 + 0.35 * i:.2f}s"/>
-  <text x="{x + 20:.1f}" y="{top + 50}" font-family="{SANS}" font-size="30" font-weight="700" fill="{c["accent"]}">{escape(place)}</text>
-  <text x="{x + 20:.1f}" y="{top + 82}" font-family="{SANS}" font-size="16" font-weight="600" fill="{c["text"]}">{escape(event)}</text>
-  <text x="{x + 20:.1f}" y="{top + 106}" font-family="{SANS}" font-size="13.5" fill="{c["muted"]}">{escape(sub)}</text>
+  <rect class="bar" x="{x + pad:.1f}" y="{top}" width="{tw - 2 * pad:.1f}" height="2" rx="1" fill="{c["accent"]}" style="animation-delay:{0.5 + 0.35 * i:.2f}s"/>
+  <text x="{x + pad:.1f}" y="{top + 50}" font-family="{SANS}" font-size="28" font-weight="700" fill="{c["accent"]}">{escape(place)}</text>
+  <text x="{x + pad:.1f}" y="{top + 82}" font-family="{SANS}" font-size="14" font-weight="600" fill="{c["text"]}">{escape(event)}</text>
+  <text x="{x + pad:.1f}" y="{top + 106}" font-family="{SANS}" font-size="12" fill="{c["muted"]}">{escape(sub)}</text>
 </g>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="6x hackathon winner: 1st at OpenAI x Anima, Buildathon London by MongoDB, UCL Entrepreneurs Fix London and kickoff() at Craven Cottage; 3rd at the Algosoup FDE Hackathon; top 5 at Tangem Build Night">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="7x hackathon winner: 1st at OpenAI x Anima, Buildathon London by MongoDB, UCL Entrepreneurs Fix London, kickoff() at Craven Cottage and the UK AI Agents Lab Hack (Modal track); 3rd at the Algosoup FDE Hackathon; top 5 at Tangem Build Night">
 <style>
   .tile {{ animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }}
   .bar {{ transform-box: fill-box; transform-origin: left; animation: grow 1.2s cubic-bezier(.2,.7,.2,1) both, glow 4s ease-in-out 2s infinite; }}
@@ -161,7 +162,7 @@ def wins(th):
   @keyframes glow {{ 0%, 100% {{ opacity: 1 }} 50% {{ opacity: .35 }} }}
   @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
 </style>
-<text x="2" y="20" font-family="{MONO}" font-size="14" letter-spacing="3" fill="{c["accent"]}">6X HACKATHON WINNER</text>
+<text x="2" y="20" font-family="{MONO}" font-size="14" letter-spacing="3" fill="{c["accent"]}">7X HACKATHON WINNER</text>
 {"".join(tiles)}
 </svg>
 '''
