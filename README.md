@@ -35,25 +35,6 @@ An AI agent that finds the patients a GP practice has lost touch with, then phon
 
 <br>
 
-### [Powerplay](https://github.com/Mustafa-OS/powerplay-releases/releases/latest)
-
-<img src="https://img.shields.io/badge/Mac_app-lives_in_the_notch-ffa31a?style=flat-square&labelColor=1f2328" alt="Mac app: lives in the notch"> <img src="https://img.shields.io/badge/Solo_build-1f2328?style=flat-square" alt="Solo build">
-
-<a href="https://youtu.be/bHWW0VQtdrM"><img src="img/projects/powerplay.webp" alt="Powerplay: Babar Azam's T20I strike rate when chasing, answered on a Mac. Click to watch the demo" width="100%"></a>
-
-<p>
-  <img src="img/projects/powerplay-answer.webp" alt="Powerplay answering Saim Ayub's ODI batting average in Pakistan since 2025" width="49%">
-  <img src="img/projects/powerplay-card.webp" alt="Powerplay's player card for Shaheen Shah Afridi's bowling" width="49%">
-</p>
-
-A Mac app for Pakistan cricket stats. Press Option + Space, ask in plain English, and the answer drops down from the notch in under a second, fully offline. A 0.8B language model I fine-tuned on my Mac only works out what you're asking; a tested stats engine calculates every number from ball-by-ball data. If it can't answer, it says so.
-
-**[Watch the demo](https://youtu.be/bHWW0VQtdrM) · [Download for Mac](https://github.com/Mustafa-OS/powerplay-releases/releases/latest)** &nbsp;·&nbsp; <sub>Swift · SwiftUI · MLX · Python · DuckDB</sub>
-
-<sub>Needs Apple silicon (M1 or later). Data: [cricsheet.org](https://cricsheet.org)</sub>
-
-<br>
-
 ### [Fit](https://github.com/Mustafa-OS/Fit)
 
 <img src="https://img.shields.io/badge/1st_place-Buildathon_London_by_MongoDB-ffa31a?style=flat-square&labelColor=1f2328" alt="1st place: Buildathon London by MongoDB"> <img src="https://img.shields.io/badge/Winner-UCL_Entrepreneurs_Fix_London-ffa31a?style=flat-square&labelColor=1f2328" alt="Winner: UCL Entrepreneurs Fix London">
@@ -87,6 +68,25 @@ An AI research desk for sports broadcasters. Over 100 Claude agents, each in its
 A robot that plays noughts and crosses with you on a whiteboard. You steer its pen by tilting your head in a sensor headband, and it gets harder every time you win, up to a minimax opponent you can't beat. Built with Musa bin Ali Sajjad.
 
 **[Watch the video](https://www.youtube.com/watch?v=xFsspitdbnM) · [Code](https://github.com/Mustafa-OS/Gizmo)** &nbsp;·&nbsp; <sub>ESP32 · MicroPython · Arduino C++ · Fusion 360</sub>
+
+<br>
+
+### [Powerplay](https://github.com/Mustafa-OS/powerplay-releases/releases/latest)
+
+<img src="https://img.shields.io/badge/Mac_app-lives_in_the_notch-ffa31a?style=flat-square&labelColor=1f2328" alt="Mac app: lives in the notch"> <img src="https://img.shields.io/badge/Solo_build-1f2328?style=flat-square" alt="Solo build">
+
+<a href="https://youtu.be/bHWW0VQtdrM"><img src="img/projects/powerplay.webp" alt="Powerplay: Babar Azam's T20I strike rate when chasing, answered on a Mac. Click to watch the demo" width="100%"></a>
+
+<p>
+  <img src="img/projects/powerplay-answer.webp" alt="Powerplay answering Saim Ayub's ODI batting average in Pakistan since 2025" width="49%">
+  <img src="img/projects/powerplay-card.webp" alt="Powerplay's player card for Shaheen Shah Afridi's bowling" width="49%">
+</p>
+
+A Mac app for Pakistan cricket stats. Press Option + Space, ask in plain English, and the answer drops down from the notch in under a second, fully offline. Qwen3.5-0.8B, a small language model I fine-tuned with LoRA on my Mac, only works out what you're asking; a tested stats engine calculates every number from ball-by-ball data. If it can't answer, it says so.
+
+**[Watch the demo](https://youtu.be/bHWW0VQtdrM) · [Download for Mac](https://github.com/Mustafa-OS/powerplay-releases/releases/latest)** &nbsp;·&nbsp; <sub>Qwen3.5-0.8B · MLX · Swift · SwiftUI · Python · DuckDB</sub>
+
+<sub>Needs Apple silicon (M1 or later). Data: [cricsheet.org](https://cricsheet.org)</sub>
 
 <br>
 
